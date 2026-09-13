@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* O CLI do Originkit escreve em src/components/originkit — o Tailwind precisa
+   varrer essa pasta ou as classes dos componentes somem no build. */
+@source "../components/originkit";
+
+@theme {
+  --font-sans: var(--fonte-corpo), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--fonte-titulo), var(--fonte-corpo), ui-sans-serif, sans-serif;
+
+  /* Paleta tirada do logotipo do cliente: o "LC" dourado sobre grafite.
+     Quase-preto neutro para o fundo, âmbar só onde precisa puxar o olho. */
+  --color-base: #0a0a0b;
+  --color-superficie: #121214;
+  --color-superficie-2: #17171a;
+  --color-linha: #232327;
+  --color-texto: #f4f4f5;
+  --color-suave: #a1a1aa;
+  --color-marca: #e9a31b;
+  --color-marca-claro: #f5c14e;
+  --color-marca-escuro: #4a3208;
+  /* Acento frio, usado só no lado "depois" e nos sinais de higienização. */
+  --color-limpo: #38bdf8;
+}
+
+/* Textura discreta de fundo — dá profundidade sem virar padrão chamativo. */
+@utility fundo-pontos {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in oklab, white 6%, transparent) 1px,
+    transparent 0
+  );
+  background-size: 26px 26px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Altura do cabeçalho fixo, para a âncora não parar debaixo dele. */
+    scroll-padding-top: 4.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-base);
+    color: var(--color-texto);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    /* O celular é a tela principal deste site: nada pode vazar na horizontal. */
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-marca);
+    color: #17120a;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-marca-claro);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* O marcador nativo do <details> é substituído por um ícone próprio. */
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

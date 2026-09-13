@@ -1,0 +1,89 @@
+{
+  "_nota": "URLs assinadas do CDN da Meta, coletadas das paginas publicas de post. Expiram em horas — servem so para o download unico feito por baixar-fotos.mjs. Nada aqui vai para producao.",
+  "posts": [
+    {
+      "codigo": "DLnZST-gkU9",
+      "legenda": "Cadeiras de jantar novas outra vez com aquele padrao Lc_lavanderia_a_seco",
+      "data": "2025-07-02",
+      "tipo": "carrossel",
+      "arquivos": [
+        {
+          "nome": "cadeiras-antes",
+          "url": "https://instagram.frec37-1.fna.fbcdn.net/v/t51.82787-15/670382814_18398594188144462_8959801694140619961_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzY2ODAxMTYxMDc3OTMwMTgxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=hZBjtZHYLjMQ7kNvwFsZ0Sm&_nc_oc=Adpj1Y0LT7mFEzyQIrIc7gnWFsxJ_vU0Az9t8jMtMcL1vEVjw5Vt0hR_LjeF-hj738U&_nc_zt=23&_nc_ht=instagram.frec37-1.fna&_nc_gid=j9nFxezU_f4sK5uT0pWnxA&_nc_ss=79a8c&oh=00_AQJ9scxqG7Bhy3DWCKOFe3VqOvedH_lDNrcRhuBFzLMpMQ&oe=6AACFFC1"
+        },
+        {
+          "nome": "cadeiras-depois",
+          "url": "https://instagram.frec29-1.fna.fbcdn.net/v/t51.82787-15/654562977_17928562473069694_1519716409487975194_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MzY2ODAxMTYxMDU2OTY4NDk0MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=9Z_dJZNeIqcQ7kNvwFzgcaM&_nc_oc=AdoW4xv_m51GUrAUoe_gDAVrAC0SapMgujZsM7A1IjDgcmOLU9CM9Y6sWXJeQ5d63bg&_nc_zt=23&_nc_ht=instagram.frec29-1.fna&_nc_gid=j9nFxezU_f4sK5uT0pWnxA&_nc_ss=79a8c&oh=00_AQK3T86t9kFypj61CXnWvLd00PB1Qjmc5AyHaQFcdOLnuw&oe=6AACFAFA"
+        }
+      ]
+    },
+    {
+      "codigo": "CqanxAEunjV",
+      "legenda": "",
+      "data": "2023-03-30",
+      "tipo": "carrossel",
+      "arquivos": [
+        {
+          "nome": "carrossel2-1",
+          "url": "https://instagram.frec9-1.fna.fbcdn.net/v/t51.82787-15/653577956_18074906369161854_1652519886660949961_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzA2OTk0MDk4MjExMjM4MzgyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=1tSv0qLqNbQQ7kNvwFngWQY&_nc_oc=AdpbhZM-0NzExfSqXwx4qe2V5oZUr1ZhBiYspjQChW2h5f_nJUi60U5loLGGoN7qdVk&_nc_zt=23&_nc_ht=instagram.frec9-1.fna&_nc_gid=IwyuzW2Q52qSqz5w55YCng&_nc_ss=79a8c&oh=00_AQK38TIhOFp8G0VgOyWMhmWE6DmczIifIN6NqZPVwpAq2A&oe=6AACE4B6"
+        },
+        {
+          "nome": "carrossel2-2",
+          "url": "https://instagram.frec37-1.fna.fbcdn.net/v/t51.82787-15/656102972_18119290351622489_5499557226752388357_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzA2OTk0MDk4MjEyMDg2OTc2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=FVzErWRakrIQ7kNvwFveN2I&_nc_oc=AdpdZMu28aVLnWg8CZzUxzeHSGphtLW007h_DUcMJYNw-tMEh6u3DRK6IsetU-D6eLI&_nc_zt=23&_nc_ht=instagram.frec37-1.fna&_nc_gid=IwyuzW2Q52qSqz5w55YCng&_nc_ss=79a8c&oh=00_AQKZyr8ePlxZ6nkJy0OUrVKgntFu6P_eUVAiCzYTT1gV4Q&oe=6AACEF2E"
+        },
+        {
+          "nome": "carrossel2-3",
+          "url": "https://instagram.frec29-1.fna.fbcdn.net/v/t51.82787-15/653632954_18045646850729680_1836485072648564656_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzA2OTk0MDk4MjEyMDk0NjkyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=izrulCUS_sUQ7kNvwFoTVhx&_nc_oc=Adoz7nzNwjiQ1mZvY1SGV7lXQCam4cgnlsyCsaUKaB_7msz9xBYaThgRyvjWvLSR7tU&_nc_zt=23&_nc_ht=instagram.frec29-1.fna&_nc_gid=IwyuzW2Q52qSqz5w55YCng&_nc_ss=79a8c&oh=00_AQKJCuQNNDs4JhIembiMVP-BkOOhqXlFpCswDqxP48XSWQ&oe=6AACE076"
+        }
+      ]
+    },
+    {
+      "codigo": "DZLq1TGAp3l",
+      "legenda": "Sofa Novo Outra Vez",
+      "data": "2026-06-04",
+      "tipo": "unica",
+      "arquivos": [
+        {
+          "nome": "sofa-2026",
+          "url": "https://instagram.frec9-1.fna.fbcdn.net/v/t51.82787-15/718238186_18367230511228860_8847747423141042071_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzkxMjQwOTA4MTg4OTA3MDU2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=afp5NYKQPL8Q7kNvwFO2qMi&_nc_oc=Adq3swxc11kNLKNosG6mfquqxdV4yA9gx__H2rXMwlmwLoD4CjbGbc2hkly-oaRhxBE&_nc_zt=23&_nc_ht=instagram.frec9-1.fna&_nc_gid=AAP1qr9hDtZSPmmNqAPcQA&_nc_ss=79a8c&oh=00_AQJ610p800LlsMSU6UifhZMovGHmCDkNzBsLWiMNpNXFPg&oe=6AACE68B"
+        }
+      ]
+    },
+    {
+      "codigo": "DKr832SgLgx",
+      "legenda": "Sofa Novo Outra Vez e com Lc_lavanderia_a_seco",
+      "data": "2025-06-09",
+      "tipo": "unica",
+      "arquivos": [
+        {
+          "nome": "sofa-2025",
+          "url": "https://instagram.frec30-1.fna.fbcdn.net/v/t51.82787-15/626842985_18178697629334707_8407859343969503313_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzY1MTI3OTY0MzU2ODI4OTg0MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=8hK9lJHYCY4Q7kNvwHH7j41&_nc_oc=AdoY06mQlspYqyMOp8PmPeVHpp9DUVQY5xSlOWZ5_yaIcPQeIhe8gO2X9VWngMvxEp0&_nc_zt=23&_nc_ht=instagram.frec30-1.fna&_nc_gid=oGEjUJWjf5YgkwN19funsQ&_nc_ss=79a8c&oh=00_AQK99kDvQRIG-Vfcsvb4tBFODx9a-ylW_ZZmq0aEbf4PDA&oe=6AACD057"
+        }
+      ]
+    },
+    {
+      "codigo": "Cvo_XvtgVmy",
+      "legenda": "Colchao Novo Outra Vez e com Lc_lavanderia_a_seco",
+      "data": "2023-08-07",
+      "tipo": "unica",
+      "arquivos": [
+        {
+          "nome": "colchao",
+          "url": "https://instagram.frec37-1.fna.fbcdn.net/v/t51.82787-15/627278382_18158407276419554_5565954953481580684_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MzE2NDA1NzQ0NjkzNTI1NTQ3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=xB_HpMRdOt8Q7kNvwFUOQNK&_nc_oc=Adq9-4Oj3xaDQbg8YHvs4TzmepAfUuMPhaTDKlw7wW183vamWtHSG-tap0H6NoG_bz4&_nc_zt=23&_nc_ht=instagram.frec37-1.fna&_nc_gid=58Jrf9qVEyx4Y9vp_Zws0Q&_nc_ss=79a8c&oh=00_AQLMmdSoVWVhDBqQcHfH9GEfmgSq4wpim3EAgiRRvXLgOQ&oe=6AACE8A8"
+        }
+      ]
+    },
+    {
+      "codigo": "CaigpCTOtNy",
+      "legenda": "",
+      "data": "2022-02-28",
+      "tipo": "unica",
+      "arquivos": [
+        {
+          "nome": "antigo-2022",
+          "url": "https://instagram.frec37-1.fna.fbcdn.net/v/t51.82787-15/621838598_18087449717471282_6425024508175714728_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mjc4MzkzMTA3NzEyNTM5NTMxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=1VhhOzeN5WQQ7kNvwH87EIN&_nc_oc=Ado_lr8EgE1II9YMThEH5l-PA-RaCR4xxjKJAjOlpvXDdxdLZJQLTc9SJuLYDa8N70w&_nc_zt=23&_nc_ht=instagram.frec37-1.fna&_nc_gid=kfQjWSbdbovLL_lFsm_xoA&_nc_ss=79a8c&oh=00_AQJOekImhWZhlGVPQw5pAwVSakUBdmyfmZTiynedIBXs2w&oe=6AACEAA8"
+        }
+      ]
+    }
+  ]
+}
