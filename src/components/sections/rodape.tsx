@@ -105,7 +105,7 @@ export function Rodape() {
           <p>
             Site desenvolvido por{" "}
             <a
-              href="https://portfoliodevaqn.netlify.app/demos"
+              href="https://devaqn.site/demos"
               target="_blank"
               rel="noopener noreferrer"
               className="text-suave underline underline-offset-2 transition-colors hover:text-texto"
