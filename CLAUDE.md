@@ -38,7 +38,7 @@ disser agora vale mais — e não invente fatos que não estejam nesta lista.
 - Atende pequenos negocios locais brasileiros numa faixa ampla de nichos: barbearia, restaurante, sushi, empadas, tabacaria, consultorio e clinica, academia e jiu-jitsu, creche, desentupidora, buffet, mercado, casa de racao, revenda de ferramentas, telefonia e produtora musical
 - Mantem ritmo alto de projetos curtos para clientes: sete projetos novos em tres semanas (ago-set/2026), cada um tipicamente um site ou sistema sob medida para um negocio local
 - Formacao: Tecnico em Analise e Desenvolvimento de Sistemas pelo SENAI-PE (jun/2024 a dez/2025) e Bacharelado em ADS na UNIFBV, em andamento
-- Nome completo Pedro Miguel Aquino Costa Gomes, de Recife-PE. Contato: pedromiguelaqn@gmail.com, WhatsApp (81) 99819-1625, github.com/devaqn, linkedin.com/in/pedro-miguel
+- Nome completo Pedro Miguel Aquino Costa Gomes, de Recife-PE. Contato: pedromiguelaqn@gmail.com, WhatsApp (81) 99779-6004, github.com/devaqn, linkedin.com/in/pedro-miguel
 
 ### Decisao — decisões já tomadas e suas razões
 - Decidiu manter privados os repositorios dos SaaS maiores (AI Sales OS, AI Customer Support OS, painel DevOps); nos cards de portfolio eles aparecem como case study, sem link para o codigo
